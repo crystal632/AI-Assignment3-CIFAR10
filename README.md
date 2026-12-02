@@ -1,6 +1,6 @@
 # 当代人工智能作业三：CIFAR-10 图像分类
 
-> GitHub 仓库链接：**提交前请替换为你实际创建的 GitHub 仓库 URL，并将该 URL 填入实验报告首页。**
+> GitHub 仓库链接：[https://github.com/crystal632/AI-Assignment3-CIFAR10](https://github.com/crystal632/AI-Assignment3-CIFAR10)
 
 ## 1. 项目内容
 - 数据集：CIFAR-10，50,000 张训练图像、10,000 张测试图像，10 类，图像大小 32×32。
@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 ## 3. 运行
 ```bash
-python train.py --epochs 30 --batch-size 128 --lr 0.001 --seed 42
+python train.py --epochs 2 --batch-size 128 --lr 0.001 --seed 42
 ```
 首次运行会自动下载 CIFAR-10。若网络或显存不足，可将 `--batch-size` 改为 64，或将 `--workers` 改为 0。CPU 训练可能需要较长时间。
 
